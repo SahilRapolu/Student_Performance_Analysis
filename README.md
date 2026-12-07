@@ -1,5 +1,4 @@
-# Student_Performance_Analysis
-# Student Performance Analysis 📊
+# Student Performance Analysis 
 
 ## Project Overview
 This project explores student academic performance using Python. The goal is to understand how different factors relate to students' mathematics, reading, and writing scores.
